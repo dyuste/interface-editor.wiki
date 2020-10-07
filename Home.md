@@ -32,8 +32,7 @@ Connect everything with wires and burn the project into VHDL
 
 Resulting VHDL:
 
-`    
-    ENTITY Model01 IS
+`    ENTITY Model01 IS
         PORT( A_I : OUT BIT; B_I : OUT BIT; F_O : IN BIT);
     END Model01;
 
@@ -59,5 +58,4 @@ Resulting VHDL:
           AND210 : AND2 PORT MAP( WireLine19, WireLine16, B_I);
           OR211 : OR2 PORT MAP( F_O, WireLine17, WireLine19);
           INV6 : INV PORT MAP( WireLine13, B_I);
-    END estructural;
-`
+    END estructural;`
