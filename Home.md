@@ -32,7 +32,7 @@ Connect everything with wires and burn the project into VHDL
 
 Resulting VHDL:
 
-`
+`    
     ENTITY Model01 IS
         PORT( A_I : OUT BIT; B_I : OUT BIT; F_O : IN BIT);
     END Model01;
